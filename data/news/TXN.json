@@ -1,7 +1,7 @@
 {
   "ticker": "TXN",
-  "generated_at_utc": "2026-12-02T03:27:08Z",
-  "error": "HTTP Error 429: Too Many Requests",
+  "generated_at_utc": "2026-12-03T03:01:51Z",
+  "error": "Expecting value: line 1 column 1 (char 0)",
   "count": 0,
   "items": []
 }
