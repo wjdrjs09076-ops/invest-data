@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T17:13:39Z",
+  "generated_at_utc": "2026-12-17T00:03:30Z",
   "universes": [
     {
       "universe": "S&P 500",
@@ -8,19 +8,19 @@
           "title": "Today's BUY Candidates",
           "items": [
             {
-              "ticker": "FISV",
-              "label": "HOLD • score 66",
-              "reason": "RSI 29, 5D -9.2%, 20D -24.8%"
-            },
-            {
-              "ticker": "CRM",
-              "label": "HOLD • score 66",
-              "reason": "RSI 20, 5D -11.3%, 20D -20.3%"
-            },
-            {
               "ticker": "LYB",
               "label": "HOLD • score 66",
-              "reason": "RSI 20, 5D -13.2%, 20D -23.3%"
+              "reason": "RSI 19, 5D -15.3%, 20D -25.2%"
+            },
+            {
+              "ticker": "BAC",
+              "label": "HOLD • score 61",
+              "reason": "RSI 29, 5D -3.6%, 20D -8.8%"
+            },
+            {
+              "ticker": "WSM",
+              "label": "HOLD • score 61",
+              "reason": "RSI 29, 5D -3.7%, 20D -27.1%"
             }
           ]
         },
@@ -29,52 +29,52 @@
           "items": [
             {
               "ticker": "PANW",
-              "label": "20D 45.9%",
+              "label": "20D 47.2%",
               "reason": ""
             },
             {
               "ticker": "FFIV",
-              "label": "20D 42.5%",
+              "label": "20D 43.2%",
               "reason": ""
             },
             {
               "ticker": "FTNT",
-              "label": "20D 38.5%",
-              "reason": ""
-            },
-            {
-              "ticker": "AKAM",
-              "label": "20D 29.3%",
+              "label": "20D 39.9%",
               "reason": ""
             },
             {
               "ticker": "AXON",
-              "label": "20D 28.8%",
+              "label": "20D 31.0%",
+              "reason": ""
+            },
+            {
+              "ticker": "AKAM",
+              "label": "20D 30.4%",
               "reason": ""
             },
             {
               "ticker": "CSCO",
-              "label": "20D 25.6%",
+              "label": "20D 26.3%",
               "reason": ""
             },
             {
               "ticker": "CHTR",
-              "label": "20D 24.5%",
-              "reason": ""
-            },
-            {
-              "ticker": "BIIB",
-              "label": "20D 19.8%",
+              "label": "20D 24.4%",
               "reason": ""
             },
             {
               "ticker": "WDC",
-              "label": "20D 18.2%",
+              "label": "20D 22.8%",
+              "reason": ""
+            },
+            {
+              "ticker": "BIIB",
+              "label": "20D 19.2%",
               "reason": ""
             },
             {
               "ticker": "TKO",
-              "label": "20D 17.9%",
+              "label": "20D 18.2%",
               "reason": ""
             }
           ]
@@ -88,27 +88,27 @@
           "items": [
             {
               "ticker": "NVDA",
-              "label": "Vol 137%",
+              "label": "Vol 138%",
               "reason": ""
             },
             {
               "ticker": "SNDK",
-              "label": "Vol 132%",
+              "label": "Vol 136%",
               "reason": ""
             },
             {
               "ticker": "MU",
-              "label": "Vol 124%",
+              "label": "Vol 125%",
               "reason": ""
             },
             {
               "ticker": "DELL",
-              "label": "Vol 120%",
+              "label": "Vol 121%",
               "reason": ""
             },
             {
               "ticker": "MPWR",
-              "label": "Vol 111%",
+              "label": "Vol 112%",
               "reason": ""
             },
             {
@@ -117,23 +117,23 @@
               "reason": ""
             },
             {
-              "ticker": "STX",
-              "label": "Vol 105%",
-              "reason": ""
-            },
-            {
               "ticker": "CIEN",
-              "label": "Vol 103%",
+              "label": "Vol 110%",
               "reason": ""
             },
             {
-              "ticker": "TER",
-              "label": "Vol 101%",
+              "ticker": "STX",
+              "label": "Vol 109%",
               "reason": ""
             },
             {
               "ticker": "WDC",
-              "label": "Vol 101%",
+              "label": "Vol 105%",
+              "reason": ""
+            },
+            {
+              "ticker": "TER",
+              "label": "Vol 104%",
               "reason": ""
             }
           ]
@@ -149,17 +149,17 @@
             {
               "ticker": "MSFT",
               "label": "HOLD • score 60",
-              "reason": "RSI 29, 5D -7.4%, 20D -16.1%"
-            },
-            {
-              "ticker": "GOOGL",
-              "label": "HOLD • score 54",
-              "reason": "RSI 35, 5D -6.9%, 20D -6.1%"
+              "reason": "RSI 28, 5D -7.8%, 20D -16.4%"
             },
             {
               "ticker": "AAPL",
               "label": "HOLD • score 54",
-              "reason": "RSI 32, 5D -7.6%, 20D -7.5%"
+              "reason": "RSI 32, 5D -7.3%, 20D -7.2%"
+            },
+            {
+              "ticker": "META",
+              "label": "HOLD • score 52",
+              "reason": "RSI 59, 5D 4.2%, 20D 9.6%"
             }
           ]
         },
@@ -168,52 +168,52 @@
           "items": [
             {
               "ticker": "META",
-              "label": "20D 7.7%",
+              "label": "20D 9.6%",
               "reason": ""
             },
             {
               "ticker": "AVGO",
-              "label": "20D 4.7%",
-              "reason": ""
-            },
-            {
-              "ticker": "PEP",
-              "label": "20D -3.0%",
+              "label": "20D 5.6%",
               "reason": ""
             },
             {
               "ticker": "AMZN",
-              "label": "20D -4.0%",
+              "label": "20D -2.9%",
+              "reason": ""
+            },
+            {
+              "ticker": "PEP",
+              "label": "20D -3.1%",
               "reason": ""
             },
             {
               "ticker": "TSLA",
-              "label": "20D -4.6%",
-              "reason": ""
-            },
-            {
-              "ticker": "COST",
-              "label": "20D -5.9%",
+              "label": "20D -4.4%",
               "reason": ""
             },
             {
               "ticker": "GOOGL",
+              "label": "20D -5.0%",
+              "reason": ""
+            },
+            {
+              "ticker": "COST",
               "label": "20D -6.1%",
               "reason": ""
             },
             {
               "ticker": "AAPL",
-              "label": "20D -7.5%",
+              "label": "20D -7.2%",
               "reason": ""
             },
             {
               "ticker": "MSFT",
-              "label": "20D -16.1%",
+              "label": "20D -16.4%",
               "reason": ""
             },
             {
               "ticker": "NVDA",
-              "label": "20D -22.7%",
+              "label": "20D -20.6%",
               "reason": ""
             }
           ]
@@ -227,7 +227,7 @@
           "items": [
             {
               "ticker": "NVDA",
-              "label": "Vol 137%",
+              "label": "Vol 138%",
               "reason": ""
             },
             {
@@ -242,12 +242,12 @@
             },
             {
               "ticker": "META",
-              "label": "Vol 51%",
+              "label": "Vol 52%",
               "reason": ""
             },
             {
               "ticker": "GOOGL",
-              "label": "Vol 45%",
+              "label": "Vol 46%",
               "reason": ""
             },
             {
@@ -288,17 +288,17 @@
             {
               "ticker": "JPM",
               "label": "HOLD • score 60",
-              "reason": "RSI 23, 5D -7.3%, 20D -12.2%"
+              "reason": "RSI 26, 5D -6.6%, 20D -11.5%"
             },
             {
               "ticker": "MSFT",
               "label": "HOLD • score 60",
-              "reason": "RSI 29, 5D -7.4%, 20D -16.1%"
+              "reason": "RSI 28, 5D -7.8%, 20D -16.4%"
             },
             {
-              "ticker": "AAPL",
+              "ticker": "JNJ",
               "label": "HOLD • score 54",
-              "reason": "RSI 32, 5D -7.6%, 20D -7.5%"
+              "reason": "RSI 35, 5D -4.9%, 20D -8.6%"
             }
           ]
         },
@@ -307,52 +307,52 @@
           "items": [
             {
               "ticker": "DIS",
-              "label": "20D 8.1%",
+              "label": "20D 8.0%",
               "reason": ""
             },
             {
               "ticker": "MCD",
-              "label": "20D 3.2%",
+              "label": "20D 1.9%",
               "reason": ""
             },
             {
               "ticker": "PG",
-              "label": "20D 1.6%",
+              "label": "20D 0.6%",
               "reason": ""
             },
             {
               "ticker": "V",
-              "label": "20D 1.0%",
-              "reason": ""
-            },
-            {
-              "ticker": "KO",
-              "label": "20D -4.8%",
+              "label": "20D 0.5%",
               "reason": ""
             },
             {
               "ticker": "CAT",
-              "label": "20D -5.6%",
+              "label": "20D -4.6%",
+              "reason": ""
+            },
+            {
+              "ticker": "KO",
+              "label": "20D -5.2%",
               "reason": ""
             },
             {
               "ticker": "AAPL",
-              "label": "20D -7.5%",
+              "label": "20D -7.2%",
               "reason": ""
             },
             {
               "ticker": "JNJ",
-              "label": "20D -8.3%",
+              "label": "20D -8.6%",
               "reason": ""
             },
             {
               "ticker": "JPM",
-              "label": "20D -12.2%",
+              "label": "20D -11.5%",
               "reason": ""
             },
             {
               "ticker": "MSFT",
-              "label": "20D -16.1%",
+              "label": "20D -16.4%",
               "reason": ""
             }
           ]
@@ -366,7 +366,7 @@
           "items": [
             {
               "ticker": "CAT",
-              "label": "Vol 53%",
+              "label": "Vol 54%",
               "reason": ""
             },
             {
@@ -391,7 +391,7 @@
             },
             {
               "ticker": "JPM",
-              "label": "Vol 22%",
+              "label": "Vol 23%",
               "reason": ""
             },
             {
@@ -401,7 +401,7 @@
             },
             {
               "ticker": "MCD",
-              "label": "Vol 18%",
+              "label": "Vol 19%",
               "reason": ""
             },
             {
@@ -411,7 +411,7 @@
             },
             {
               "ticker": "PG",
-              "label": "Vol 14%",
+              "label": "Vol 13%",
               "reason": ""
             }
           ]
