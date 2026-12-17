@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T00:03:30Z",
+  "generated_at_utc": "2026-12-17T05:51:05Z",
   "universes": [
     {
       "universe": "S&P 500",
@@ -307,7 +307,7 @@
           "items": [
             {
               "ticker": "DIS",
-              "label": "20D 8.0%",
+              "label": "20D 8.8%",
               "reason": ""
             },
             {
@@ -376,7 +376,7 @@
             },
             {
               "ticker": "DIS",
-              "label": "Vol 29%",
+              "label": "Vol 28%",
               "reason": ""
             },
             {
