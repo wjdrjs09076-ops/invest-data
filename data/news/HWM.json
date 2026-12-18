@@ -1,7 +1,7 @@
 {
   "ticker": "HWM",
-  "generated_at_utc": "2026-12-18T05:51:01Z",
-  "error": "HTTP Error 429: Too Many Requests",
+  "generated_at_utc": "2026-12-18T13:16:54Z",
+  "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
   "count": 0,
   "items": []
 }
