@@ -1,7 +1,7 @@
 {
   "ticker": "UDR",
-  "generated_at_utc": "2026-12-19T00:51:59Z",
-  "error": "HTTP Error 429: Too Many Requests",
+  "generated_at_utc": "2026-12-19T09:36:27Z",
+  "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
   "count": 0,
   "items": []
 }
