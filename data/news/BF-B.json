@@ -1,7 +1,7 @@
 {
   "ticker": "BF-B",
-  "generated_at_utc": "2026-12-23T19:16:07Z",
-  "error": "HTTP Error 429: Too Many Requests",
+  "generated_at_utc": "2026-12-24T01:49:27Z",
+  "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
   "count": 0,
   "items": []
 }
