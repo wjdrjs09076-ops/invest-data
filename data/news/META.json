@@ -1,7 +1,7 @@
 {
   "ticker": "META",
-  "generated_at_utc": "2026-12-25T11:00:59Z",
-  "error": "HTTP Error 429: Too Many Requests",
+  "generated_at_utc": "2026-12-25T18:57:30Z",
+  "error": "<urlopen error timed out>",
   "count": 0,
   "items": []
 }
