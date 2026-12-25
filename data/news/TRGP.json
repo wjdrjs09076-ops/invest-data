@@ -1,7 +1,7 @@
 {
   "ticker": "TRGP",
-  "generated_at_utc": "2026-12-24T19:12:15Z",
-  "error": "Expecting value: line 1 column 1 (char 0)",
+  "generated_at_utc": "2026-12-25T01:43:56Z",
+  "error": "HTTP Error 429: Too Many Requests",
   "count": 0,
   "items": []
 }
