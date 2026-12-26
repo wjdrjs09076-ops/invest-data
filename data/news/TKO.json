@@ -1,7 +1,7 @@
 {
   "ticker": "TKO",
-  "generated_at_utc": "2026-12-26T10:33:33Z",
-  "error": "HTTP Error 429: Too Many Requests",
+  "generated_at_utc": "2026-12-26T17:49:06Z",
+  "error": "HTTP Error 404: Not Found",
   "count": 0,
   "items": []
 }
