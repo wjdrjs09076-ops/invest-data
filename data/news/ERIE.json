@@ -1,7 +1,7 @@
 {
   "ticker": "ERIE",
-  "generated_at_utc": "2026-12-27T06:26:55Z",
-  "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+  "generated_at_utc": "2026-12-27T13:54:37Z",
+  "error": "HTTP Error 429: Too Many Requests",
   "count": 0,
   "items": []
 }
