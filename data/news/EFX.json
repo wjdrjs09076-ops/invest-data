@@ -1,7 +1,7 @@
 {
   "ticker": "EFX",
-  "generated_at_utc": "2026-12-26T17:49:06Z",
-  "error": "HTTP Error 404: Not Found",
+  "generated_at_utc": "2026-12-26T22:22:02Z",
+  "error": "HTTP Error 429: Too Many Requests",
   "count": 0,
   "items": []
 }
