@@ -1,7 +1,7 @@
 {
   "ticker": "GLW",
-  "generated_at_utc": "2026-12-30T07:10:15Z",
-  "error": "HTTP Error 429: Too Many Requests",
+  "generated_at_utc": "2026-12-30T17:15:51Z",
+  "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
   "count": 0,
   "items": []
 }
