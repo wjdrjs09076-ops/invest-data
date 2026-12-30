@@ -1,7 +1,7 @@
 {
   "ticker": "EBAY",
-  "generated_at_utc": "2026-12-29T17:29:59Z",
-  "error": "Expecting value: line 1 column 1 (char 0)",
+  "generated_at_utc": "2026-12-29T23:54:04Z",
+  "error": "HTTP Error 429: Too Many Requests",
   "count": 0,
   "items": []
 }
